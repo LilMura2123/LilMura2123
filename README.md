@@ -11,4 +11,4 @@ I build applied AI and machine learning projects in Python, with a focus on foot
 
 ## Hackathon
 
-**Alpha · Alfa-Bank Hackathon finalist team** — I helped build a prototype that helps entrepreneurs explore affordable loan terms and prepare a loan application.
+**[Alfa Pulse](https://github.com/vikospodoba/Alpha) · Alfa-Bank Hackathon finalist team** — I helped build a lending platform prototype where entrepreneurs, loan agents, and bank analysts work on the same loan application.
